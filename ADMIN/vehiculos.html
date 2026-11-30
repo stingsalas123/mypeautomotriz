@@ -1,0 +1,359 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehículos | AutoPartes</title>
+    <link rel="stylesheet" href="../CSS/inicio.css">
+    <link rel="stylesheet" href="../CSS/menu.css">
+    <link rel="stylesheet" href="../CSS/vehiculos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="../JS/menu.js" defer></script>
+    <script src="../JS/vehiculos.js" defer></script>
+</head>
+<body>
+    <!-- MENÚ LATERAL -->
+    <aside class="menu-lateral" id="menu-lateral">
+        
+        <div class="menu-marca">
+            <br>
+            <img src="../IMG/Logo AVERAGE MYPE AHHH.png" alt="Logo AutoPartes">
+
+        </div>
+
+        <nav class="menu-navegacion">
+
+            <span class="menu-seccion">PRINCIPAL</span>
+
+            <a href="inicio.html" class="menu-enlace">
+                <i class="fa-solid fa-house"></i>
+                <span class="menu-texto">Inicio</span>
+            </a>
+
+            <span class="menu-seccion">ALMACÉN</span>
+
+            <div class="menu-grupo">
+
+                <!-- Clic aquí lleva a almacenes.html -->
+                <a href="almacenes.html"
+                class="menu-enlace menu-enlace-submenu">
+
+                    <i class="fa-solid fa-warehouse"></i>
+                    <span class="menu-texto">Almacenes</span>
+                    <span class="menu-flecha">›</span>
+
+                </a>
+
+                <!-- Subopciones de Almacenes -->
+                <div class="menu-subopciones">
+
+                    <a href="ubicaciones.html" class="submenu-enlace">
+                        <i class="fa-regular fa-map"></i>
+                        <span>Ubicaciones</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="menu-grupo">
+                
+                <a href="productos.html"
+                class="menu-enlace menu-enlace-submenu">
+
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                    <span class="menu-texto">Productos</span>
+                    <span class="menu-flecha">›</span>
+
+                </a>
+
+                <!-- Subopciones adicionales -->
+                <div class="menu-subopciones">
+
+                    <a href="marcas.html" class="submenu-enlace">
+                        <i class="fa-solid fa-tags"></i>
+                        <span>Marcas</span>
+                    </a>
+
+                    <a href="categorias.html" class="submenu-enlace">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Categorías</span>
+                    </a>
+
+                    <a href="unidades.html" class="submenu-enlace">
+                        <i class="fa-solid fa-ruler-combined"></i>
+                        <span>Unidades de medida</span>
+                    </a>
+
+                    <a href="compatibilidad.html" class="submenu-enlace">
+                        <i class="fa-solid fa-industry"></i>
+                        <span>Vehículos compatibles</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <span class="menu-seccion">OPERACIONES</span>
+
+            <div class="menu-grupo">
+                
+                <a href="compras.html"
+                class="menu-enlace menu-enlace-submenu">
+
+                    <i class="fa-solid fa-cart-plus"></i>
+                    <span class="menu-texto">Compras</span>
+                    <span class="menu-flecha">›</span>
+
+                </a>
+
+                <!-- Subopciones adicionales -->
+                <div class="menu-subopciones">
+
+                    <a href="condicionpago.html" class="submenu-enlace">
+                        <i class="fa-solid fa-cash-register"></i>
+                        <span>Condicion Pago</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="menu-grupo">
+                
+                <a href="ventas.html"
+                class="menu-enlace menu-enlace-submenu">
+
+                    <i class="fa-solid fa-tags"></i>
+                    <span class="menu-texto">Ventas</span>
+                    <span class="menu-flecha">›</span>
+
+                </a>
+
+                <!-- Subopciones adicionales -->
+                <div class="menu-subopciones">
+
+                    <a href="metodospago.html" class="submenu-enlace">
+                        <i class="fa-solid fa-wallet"></i>
+                        <span>Metodos de Pago</span>
+                    </a>
+
+                    <a href="tipocomprobante.html" class="submenu-enlace">
+                        <i class="fa-solid fa-ticket"></i>
+                        <span>Tipos de Comprobante</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="menu-grupo">
+                
+                <a href="clientes.html"
+                class="menu-enlace menu-enlace-submenu">
+
+                    <i class="fa-solid fa-address-book"></i>
+                    <span class="menu-texto">Clientes</span>
+                    <span class="menu-flecha">›</span>
+
+                </a>
+
+                <!-- Subopciones adicionales -->
+                <div class="menu-subopciones">
+
+                    <a href="tipocliente.html" class="submenu-enlace">
+                        <i class="fa-regular fa-font-awesome"></i>
+                        <span>Tipos de Cliente</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <a href="proveedores.html" class="menu-enlace">
+                <i class="fa-solid fa-hand-holding-hand"></i>
+                <span class="menu-texto">Proveedores</span>
+            </a>
+
+            <span class="menu-seccion">CONTROL</span>
+
+            <a href="vehiculos.html" class="menu-enlace activo">
+                <i class="fa-solid fa-car"></i>
+                <span class="menu-texto">Vehiculos</span>
+            </a>
+
+            <a href="movimientos.html" class="menu-enlace">
+                <i class="fa-solid fa-arrow-down-up-across-line"></i>
+                <span class="menu-texto">Kardex</span>
+            </a>
+
+            <a href="reportes.html" class="menu-enlace">
+                <i class="fa-solid fa-chart-column"></i>
+                <span class="menu-texto">Reportes</span>
+            </a>
+
+            <div class="menu-grupo">
+
+                <a href="empleados.html"
+                class="menu-enlace menu-enlace-submenu">
+
+                    <i class="fa-solid fa-users"></i>
+                    <span class="menu-texto">Empleados</span>
+                    <span class="menu-flecha">›</span>
+
+                </a>
+
+                <div class="menu-subopciones">
+
+                    <a href="roles.html" class="submenu-enlace">
+                        <i class="fa-solid fa-user-shield"></i>
+                        <span>Roles</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </aside>
+
+    <div class="zona-principal">
+        <header class="barra-superior">
+            <button type="button" class="btn-menu" id="btn-menu" aria-label="Contraer menú" aria-expanded="true">☰</button>
+            <div class="barra-titulo"><h1>Vehículos compatibles</h1></div>
+            <div class="barra-derecha">
+                <div class="usuario-info">
+                    <div class="usuario-datos"><strong>Shelviert Salas</strong><span>Administrador</span></div>
+                </div>
+                <a href="../index.html" class="btn-cerrar-sesion">Salir</a>
+            </div>
+        </header>
+
+        <main class="contenido-pagina catalogo-pagina">
+            <section class="catalogo-encabezado">
+                <div>
+                    <h2>Gestión de vehículos compatibles</h2>
+                    <p>Registra las marcas, modelos y características de los vehículos relacionados con los repuestos.</p>
+                </div>
+                <button type="button" class="btn-principal" id="btn-nuevo-vehiculo">
+                    <i class="fa-solid fa-plus"></i> Nuevo vehículo
+                </button>
+            </section>
+
+            <section class="catalogo-resumen">
+                <article class="tarjeta-resumen">
+                    <span>Total de vehículos</span><strong id="total-registros">0</strong><i class="fa-solid fa-car"></i>
+                </article>
+                <article class="tarjeta-resumen tarjeta-activos">
+                    <span>Vehículos activos</span><strong id="total-activos">0</strong><i class="fa-solid fa-circle-check"></i>
+                </article>
+                <article class="tarjeta-resumen tarjeta-inactivos">
+                    <span>Vehículos inactivos</span><strong id="total-inactivos">0</strong><i class="fa-solid fa-circle-minus"></i>
+                </article>
+            </section>
+
+            <section class="catalogo-filtros">
+                <div class="filtros-titulo">
+                    <h3><i class="fa-solid fa-filter"></i> Filtrar vehículos</h3>
+                    <button type="button" class="btn-limpiar" id="btn-limpiar-filtros">Limpiar filtros</button>
+                </div>
+                <div class="filtros-grid filtros-vehiculos">
+                    <div class="campo-filtro">
+                        <label for="buscar-vehiculo">Buscar</label>
+                        <input type="search" id="buscar-vehiculo" placeholder="Marca, modelo, versión o motor">
+                    </div>
+                    <div class="campo-filtro">
+                        <label for="filtro-marca">Marca del vehículo</label>
+                        <select id="filtro-marca"><option value="">Todas las marcas</option></select>
+                    </div>
+                    <div class="campo-filtro">
+                        <label for="filtro-anio">Año</label>
+                        <select id="filtro-anio"><option value="">Todos los años</option></select>
+                    </div>
+                    <div class="campo-filtro">
+                        <label for="filtro-estado">Estado</label>
+                        <select id="filtro-estado">
+                            <option value="">Todos los estados</option>
+                            <option value="Activo">Activo</option>
+                            <option value="Inactivo">Inactivo</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel-tabla-catalogo">
+                <div class="tabla-encabezado">
+                    <div><h3>Listado de vehículos</h3><p id="texto-resultados">Cargando vehículos...</p></div>
+                </div>
+                <div class="tabla-scroll">
+                    <table class="tabla-catalogo tabla-vehiculos">
+                        <thead>
+                            <tr>
+                                <th class="col-id">ID</th>
+                                <th>Marca</th>
+                                <th>Modelo</th>
+                                <th>Año</th>
+                                <th>Versión</th>
+                                <th>Motor</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabla-vehiculos"></tbody>
+                    </table>
+                </div>
+                <div class="pie-tabla">Los cambios son demostrativos y no se guardan en una base de datos.</div>
+            </section>
+        </main>
+    </div>
+
+    <div class="modal-catalogo" id="modal-vehiculo" hidden>
+        <section class="contenido-modal modal-vehiculo" role="dialog" aria-modal="true" aria-labelledby="titulo-modal">
+            <div class="modal-encabezado">
+                <div><h2 id="titulo-modal">Nuevo vehículo</h2><p>Completa los datos de identificación del vehículo.</p></div>
+                <button type="button" class="btn-cerrar-modal" id="btn-cerrar-modal" aria-label="Cerrar">×</button>
+            </div>
+            <form id="form-vehiculo">
+                <input type="hidden" id="vehiculo-id">
+                <div class="formulario-grid">
+                    <div class="campo-formulario">
+                        <label for="vehiculo-marca">Marca *</label>
+                        <input type="text" id="vehiculo-marca" maxlength="60" required placeholder="Ej. Toyota">
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="vehiculo-modelo">Modelo *</label>
+                        <input type="text" id="vehiculo-modelo" maxlength="80" required placeholder="Ej. Corolla">
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="vehiculo-anio">Año *</label>
+                        <input type="number" id="vehiculo-anio" min="1950" max="2100" required placeholder="Ej. 2020">
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="vehiculo-version">Versión</label>
+                        <input type="text" id="vehiculo-version" maxlength="80" placeholder="Ej. 1.8 XEi">
+                    </div>
+                    <div class="campo-formulario campo-completo">
+                        <label for="vehiculo-motor">Motor</label>
+                        <input type="text" id="vehiculo-motor" maxlength="80" placeholder="Ej. 2ZR-FE 1.8 L">
+                    </div>
+                    <div class="campo-formulario campo-completo">
+                        <label for="vehiculo-observaciones">Observaciones</label>
+                        <textarea id="vehiculo-observaciones" maxlength="300" rows="3" placeholder="Información adicional del vehículo"></textarea>
+                    </div>
+                    <div class="campo-formulario campo-completo">
+                        <label for="vehiculo-estado">Estado</label>
+                        <select id="vehiculo-estado">
+                            <option value="Activo">Activo</option>
+                            <option value="Inactivo">Inactivo</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="acciones-modal">
+                    <button type="button" class="btn-secundario" id="btn-cancelar-modal">Cancelar</button>
+                    <button type="submit" class="btn-guardar"><i class="fa-solid fa-floppy-disk"></i> Guardar</button>
+                </div>
+            </form>
+        </section>
+    </div>
+</body>
+</html>

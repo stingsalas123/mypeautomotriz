@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compras | Inventario de Repuestos</title>
+  <link rel="stylesheet" href="../CSS/inicio.css">
+  <link rel="stylesheet" href="../CSS/menu.css">
+  <link rel="stylesheet" href="../CSS/compras.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <script src="../JS/menu.js" defer></script>
+  <script src="../JS/compras.js" defer></script>
+</head>
+<body>
+  <!-- MENÚ LATERAL: se conserva la estructura del menú del proyecto -->
+  <aside class="menu-lateral" id="menu-lateral">
+    <div class="menu-marca"><br><img src="../IMG/Logo AVERAGE MYPE AHHH.png" alt="Logo AutoPartes"></div>
+    <nav class="menu-navegacion">
+      <span class="menu-seccion">PRINCIPAL</span>
+      <a href="inicio.html" class="menu-enlace"><i class="fa-solid fa-house"></i><span class="menu-texto">Inicio</span></a>
+      <span class="menu-seccion">ALMACÉN</span>
+      <div class="menu-grupo">
+        <a href="almacenes.html" class="menu-enlace menu-enlace-submenu"><i class="fa-solid fa-warehouse"></i><span class="menu-texto">Almacenes</span><span class="menu-flecha">›</span></a>
+        <div class="menu-subopciones"><a href="ubicaciones.html" class="submenu-enlace"><i class="fa-regular fa-map"></i><span>Ubicaciones</span></a></div>
+      </div>
+      <div class="menu-grupo">
+        <a href="productos.html" class="menu-enlace menu-enlace-submenu"><i class="fa-solid fa-boxes-stacked"></i><span class="menu-texto">Productos</span><span class="menu-flecha">›</span></a>
+        <div class="menu-subopciones">
+          <a href="marcas.html" class="submenu-enlace"><i class="fa-solid fa-tags"></i><span>Marcas</span></a>
+          <a href="categorias.html" class="submenu-enlace"><i class="fa-solid fa-layer-group"></i><span>Categorías</span></a>
+          <a href="unidades.html" class="submenu-enlace"><i class="fa-solid fa-ruler-combined"></i><span>Unidades de medida</span></a>
+          <a href="compatibilidad.html" class="submenu-enlace"><i class="fa-solid fa-industry"></i><span>Vehículos compatibles</span></a>
+        </div>
+      </div>
+      <span class="menu-seccion">OPERACIONES</span>
+      <div class="menu-grupo">
+        <a href="compras.html" class="menu-enlace menu-enlace-submenu"><i class="fa-solid fa-cart-plus"></i><span class="menu-texto">Compras</span><span class="menu-flecha">›</span></a>
+        <div class="menu-subopciones"><a href="condicionpago.html" class="submenu-enlace"><i class="fa-solid fa-cash-register"></i><span>Condición de pago</span></a></div>
+      </div>
+      <div class="menu-grupo">
+        <a href="ventas.html" class="menu-enlace menu-enlace-submenu"><i class="fa-solid fa-tags"></i><span class="menu-texto">Ventas</span><span class="menu-flecha">›</span></a>
+        <div class="menu-subopciones">
+          <a href="metodospago.html" class="submenu-enlace"><i class="fa-solid fa-wallet"></i><span>Métodos de pago</span></a>
+          <a href="tipocomprobante.html" class="submenu-enlace"><i class="fa-solid fa-ticket"></i><span>Tipos de comprobante</span></a>
+        </div>
+      </div>
+      <div class="menu-grupo">
+        <a href="clientes.html" class="menu-enlace menu-enlace-submenu"><i class="fa-solid fa-address-book"></i><span class="menu-texto">Clientes</span><span class="menu-flecha">›</span></a>
+        <div class="menu-subopciones"><a href="tipocliente.html" class="submenu-enlace"><i class="fa-regular fa-address-card"></i><span>Tipos de cliente</span></a></div>
+      </div>
+      <a href="proveedores.html" class="menu-enlace"><i class="fa-solid fa-hand-holding-hand"></i><span class="menu-texto">Proveedores</span></a>
+      <span class="menu-seccion">CONTROL</span>
+      <a href="vehiculos.html" class="menu-enlace"><i class="fa-solid fa-car"></i><span class="menu-texto">Vehículos</span></a>
+      <a href="movimientos.html" class="menu-enlace"><i class="fa-solid fa-arrow-down-up-across-line"></i><span class="menu-texto">Kardex</span></a>
+      <a href="reportes.html" class="menu-enlace"><i class="fa-solid fa-chart-column"></i><span class="menu-texto">Reportes</span></a>
+      <div class="menu-grupo">
+        <a href="empleados.html" class="menu-enlace menu-enlace-submenu"><i class="fa-solid fa-users"></i><span class="menu-texto">Empleados</span><span class="menu-flecha">›</span></a>
+        <div class="menu-subopciones"><a href="roles.html" class="submenu-enlace"><i class="fa-solid fa-user-shield"></i><span>Roles</span></a></div>
+      </div>
+    </nav>
+  </aside>
+
+  <div class="zona-principal">
+    <header class="barra-superior">
+      <button type="button" class="btn-menu" id="btn-menu" aria-label="Contraer menú" aria-expanded="true">☰</button>
+      <div class="barra-titulo"><h1>Compras</h1></div>
+      <div class="barra-derecha">
+        <div class="usuario-info"><div class="usuario-datos"><strong>Shelviert Salas</strong><span>Administrador</span></div></div>
+        <a href="../index.html" class="btn-cerrar-sesion">Salir</a>
+      </div>
+    </header>
+
+    <main class="contenido-pagina compras-pagina">
+      <section class="encabezado-compras">
+        <div><h2>Gestión de compras</h2><p>Registra las compras realizadas a proveedores y consulta sus productos ingresados.</p></div>
+        <button type="button" class="btn-nueva-compra" id="btn-nueva-compra"><i class="fa-solid fa-plus"></i> Nueva compra</button>
+      </section>
+
+      <section class="resumen-compras">
+        <article class="tarjeta-resumen resumen-total"><span>Total de compras</span><strong id="total-compras">0</strong><i class="fa-solid fa-cart-shopping"></i></article>
+        <article class="tarjeta-resumen resumen-registradas"><span>Registradas</span><strong id="total-registradas">0</strong><i class="fa-solid fa-circle-check"></i></article>
+        <article class="tarjeta-resumen resumen-anuladas"><span>Anuladas</span><strong id="total-anuladas">0</strong><i class="fa-solid fa-ban"></i></article>
+        <article class="tarjeta-resumen resumen-monto"><span>Importe registrado</span><strong id="monto-compras">S/ 0.00</strong><i class="fa-solid fa-coins"></i></article>
+      </section>
+
+      <section class="panel-compras">
+        <div class="filtros-titulo">
+          <h3><i class="fa-solid fa-filter"></i> Filtrar compras</h3>
+          <button type="button" id="btn-limpiar-filtros" class="btn-limpiar">Limpiar filtros</button>
+        </div>
+        <div class="filtros-compras">
+          <div class="campo-filtro filtro-busqueda"><label for="buscar-compra">Buscar</label><input type="search" id="buscar-compra" placeholder="N.º comprobante o proveedor"></div>
+          <div class="campo-filtro"><label for="filtro-proveedor">Proveedor</label><select id="filtro-proveedor"><option value="">Todos los proveedores</option></select></div>
+          <div class="campo-filtro"><label for="filtro-condicion">Condición de pago</label><select id="filtro-condicion"><option value="">Todas</option></select></div>
+          <div class="campo-filtro"><label for="filtro-estado">Estado</label><select id="filtro-estado"><option value="">Todos</option><option value="Registrada">Registrada</option><option value="Anulada">Anulada</option></select></div>
+          <div class="campo-filtro"><label for="filtro-desde">Desde</label><input type="date" id="filtro-desde"></div>
+          <div class="campo-filtro"><label for="filtro-hasta">Hasta</label><input type="date" id="filtro-hasta"></div>
+        </div>
+      </section>
+
+      <section class="panel-tabla-compras">
+        <div class="tabla-encabezado"><div><h3>Listado de compras</h3><p id="texto-resultados">Cargando compras...</p></div></div>
+        <div class="tabla-scroll">
+          <table class="tabla-compras">
+            <thead><tr><th></th><th>N.º</th><th>Fecha</th><th>Proveedor</th><th>Comprobante</th><th>Condición</th><th>Método de pago</th><th>Total</th><th>Estado</th><th>Acciones</th></tr></thead>
+            <tbody id="tabla-compras"></tbody>
+          </table>
+        </div>
+        <div class="nota-tabla"><i class="fa-solid fa-circle-info"></i> Selecciona una compra para consultar sus productos, cantidades, ubicaciones y costos.</div>
+      </section>
+    </main>
+  </div>
+
+  <!-- MODAL DE REGISTRO / EDICIÓN -->
+  <div class="modal-compra" id="modal-compra" hidden>
+    <div class="modal-contenido modal-compra-contenido">
+      <div class="modal-encabezado">
+        <div><h2 id="titulo-modal">Nueva compra</h2><p>Formulario demostrativo sin conexión a base de datos.</p></div>
+        <button type="button" class="btn-cerrar-modal" id="btn-cerrar-modal" aria-label="Cerrar">&times;</button>
+      </div>
+      <form id="form-compra">
+        <input type="hidden" id="compra-id">
+        <section class="seccion-formulario">
+          <h3><i class="fa-solid fa-file-invoice"></i> Datos generales</h3>
+          <div class="formulario-compra">
+            <div class="campo-formulario"><label for="compra-proveedor">Proveedor *</label><select id="compra-proveedor" required></select></div>
+            <div class="campo-formulario"><label for="compra-condicion">Condición de pago *</label><select id="compra-condicion" required></select></div>
+            <div class="campo-formulario"><label for="compra-metodo">Método de pago</label><select id="compra-metodo"><option value="">No especificado</option></select></div>
+            <div class="campo-formulario"><label for="compra-fecha">Fecha de compra *</label><input type="date" id="compra-fecha" required></div>
+            <div class="campo-formulario"><label for="compra-tipo-comprobante">Tipo de comprobante *</label><select id="compra-tipo-comprobante" required></select></div>
+            <div class="campo-formulario"><label for="compra-numero-comprobante">N.º de comprobante *</label><input type="text" id="compra-numero-comprobante" maxlength="30" placeholder="Ej. F001-000125" required></div>
+            <div class="campo-formulario campo-descripcion"><label for="compra-observaciones">Observaciones</label><textarea id="compra-observaciones" rows="2" maxlength="500" placeholder="Observaciones adicionales (opcional)"></textarea></div>
+          </div>
+        </section>
+
+        <section class="seccion-formulario seccion-detalles">
+          <div class="titulo-detalles"><div><h3><i class="fa-solid fa-boxes-stacked"></i> Productos de la compra</h3><p>Agrega uno o más productos recibidos.</p></div><button type="button" id="btn-agregar-detalle" class="btn-agregar-detalle"><i class="fa-solid fa-plus"></i> Agregar producto</button></div>
+          <div class="tabla-detalles-scroll">
+            <table class="tabla-detalles"><thead><tr><th>Producto</th><th>Ubicación de ingreso</th><th>Cantidad</th><th>Costo unitario</th><th>Importe</th><th></th></tr></thead><tbody id="tabla-detalles"></tbody></table>
+          </div>
+          <div class="total-compra"><span>Total de compra</span><strong id="total-formulario">S/ 0.00</strong></div>
+        </section>
+        <div class="modal-acciones">
+          <button type="button" class="btn-cancelar" id="btn-cancelar">Cancelar</button>
+          <button type="submit" class="btn-guardar"><i class="fa-solid fa-floppy-disk"></i> Guardar compra</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

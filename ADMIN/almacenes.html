@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/inicio.css">
+    <link rel="stylesheet" href="../CSS/menu.css">
+    <link rel="stylesheet" href="../CSS/almacenes.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="../JS/menu.js" defer></script>
+    <script src="../JS/almacenes.js" defer></script>
+</head>
+<body>
+    <!-- MENÚ LATERAL -->
+    <aside class="menu-lateral" id="menu-lateral">
+        
+        <div class="menu-marca">
+            <br>
+            <img src="../IMG/Logo AVERAGE MYPE AHHH.png" alt="Logo AutoPartes">
+
+        </div>
+
+        <nav class="menu-navegacion">
+
+            <span class="menu-seccion">PRINCIPAL</span>
+
+            <a href="inicio.html" class="menu-enlace">
+                <i class="fa-solid fa-house"></i>
+                <span class="menu-texto">Inicio</span>
+            </a>
+
+            <span class="menu-seccion">ALMACÉN</span>
+
+            <div class="menu-grupo">
+
+                <!-- Clic aquí lleva a almacenes.html -->
+                <a href="almacenes.html"
+                class="menu-enlace menu-enlace-submenu">
+
+                    <i class="fa-solid fa-warehouse"></i>
+                    <span class="menu-texto">Almacenes</span>
+                    <span class="menu-flecha">›</span>
+
+                </a>
+
+                <!-- Subopciones de Almacenes -->
+                <div class="menu-subopciones">
+
+                    <a href="ubicaciones.html" class="submenu-enlace">
+                        <i class="fa-regular fa-map"></i>
+                        <span>Ubicaciones</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="menu-grupo">
+                
+                <a href="productos.html"
+                class="menu-enlace menu-enlace-submenu">
+
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                    <span class="menu-texto">Productos</span>
+                    <span class="menu-flecha">›</span>
+
+                </a>
+
+                <!-- Subopciones adicionales -->
+                <div class="menu-subopciones">
+
+                    <a href="marcas.html" class="submenu-enlace">
+                        <i class="fa-solid fa-tags"></i>
+                        <span>Marcas</span>
+                    </a>
+
+                    <a href="categorias.html" class="submenu-enlace">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Categorías</span>
+                    </a>
+
+                    <a href="unidades.html" class="submenu-enlace">
+                        <i class="fa-solid fa-ruler-combined"></i>
+                        <span>Unidades de medida</span>
+                    </a>
+
+                    <a href="compatibilidad.html" class="submenu-enlace">
+                        <i class="fa-solid fa-industry"></i>
+                        <span>Vehículos compatibles</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <span class="menu-seccion">OPERACIONES</span>
+
+            <div class="menu-grupo">
+                
+                <a href="compras.html"
+                class="menu-enlace menu-enlace-submenu">
+
+                    <i class="fa-solid fa-cart-plus"></i>
+                    <span class="menu-texto">Compras</span>
+                    <span class="menu-flecha">›</span>
+
+                </a>
+
+                <!-- Subopciones adicionales -->
+                <div class="menu-subopciones">
+
+                    <a href="condicionpago.html" class="submenu-enlace">
+                        <i class="fa-solid fa-cash-register"></i>
+                        <span>Condicion Pago</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="menu-grupo">
+                
+                <a href="ventas.html"
+                class="menu-enlace menu-enlace-submenu">
+
+                    <i class="fa-solid fa-tags"></i>
+                    <span class="menu-texto">Ventas</span>
+                    <span class="menu-flecha">›</span>
+
+                </a>
+
+                <!-- Subopciones adicionales -->
+                <div class="menu-subopciones">
+
+                    <a href="metodospago.html" class="submenu-enlace">
+                        <i class="fa-solid fa-wallet"></i>
+                        <span>Metodos de Pago</span>
+                    </a>
+
+                    <a href="tipocomprobante.html" class="submenu-enlace">
+                        <i class="fa-solid fa-ticket"></i>
+                        <span>Tipos de Comprobante</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="menu-grupo">
+                
+                <a href="clientes.html"
+                class="menu-enlace menu-enlace-submenu">
+
+                    <i class="fa-solid fa-address-book"></i>
+                    <span class="menu-texto">Clientes</span>
+                    <span class="menu-flecha">›</span>
+
+                </a>
+
+                <!-- Subopciones adicionales -->
+                <div class="menu-subopciones">
+
+                    <a href="tipocliente.html" class="submenu-enlace">
+                        <i class="fa-regular fa-font-awesome"></i>
+                        <span>Tipos de Cliente</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <a href="proveedores.html" class="menu-enlace">
+                <i class="fa-solid fa-hand-holding-hand"></i>
+                <span class="menu-texto">Proveedores</span>
+            </a>
+
+            <span class="menu-seccion">CONTROL</span>
+
+            <a href="vehiculos.html" class="menu-enlace">
+                <i class="fa-solid fa-car"></i>
+                <span class="menu-texto">Vehiculos</span>
+            </a>
+
+            <a href="movimientos.html" class="menu-enlace">
+                <i class="fa-solid fa-arrow-down-up-across-line"></i>
+                <span class="menu-texto">Kardex</span>
+            </a>
+
+            <a href="reportes.html" class="menu-enlace">
+                <i class="fa-solid fa-chart-column"></i>
+                <span class="menu-texto">Reportes</span>
+            </a>
+
+            <div class="menu-grupo">
+
+                <a href="empleados.html"
+                class="menu-enlace menu-enlace-submenu">
+
+                    <i class="fa-solid fa-users"></i>
+                    <span class="menu-texto">Empleados</span>
+                    <span class="menu-flecha">›</span>
+
+                </a>
+
+                <div class="menu-subopciones">
+
+                    <a href="roles.html" class="submenu-enlace">
+                        <i class="fa-solid fa-user-shield"></i>
+                        <span>Roles</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="zona-principal">
+
+        <!-- BARRA SUPERIOR -->
+        <header class="barra-superior">
+
+            <button type="button"
+                    class="btn-menu"
+                    id="btn-menu"
+                    aria-label="Contraer menú"
+                    aria-expanded="true">
+                ☰
+            </button>
+
+            <div class="barra-titulo">
+                <h1>Almacenes</h1>
+            </div>
+
+            <div class="barra-derecha">
+
+                <div class="usuario-info">
+                    <div class="usuario-datos">
+                        <strong>Shelviert Salas</strong>
+                        <span>Administrador</span>
+                    </div>
+                </div>
+
+                <a href="../index.html" class="btn-cerrar-sesion">
+                    Salir
+                </a>
+
+            </div>
+        </header>
+
+        <!-- CONTENIDO -->
+        <main class="contenido-pagina almacen-pagina">
+
+            <!-- ENCABEZADO -->
+            <section class="encabezado-almacen">
+                <div>
+                    <h2>Gestión de almacenes</h2>
+                    <p>Administra los almacenes registrados en el sistema.</p>
+                </div>
+
+                <button type="button"
+                        class="btn-nuevo-almacen"
+                        id="btn-nuevo-almacen">
+                    <i class="fa-solid fa-plus"></i>
+                    Nuevo almacén
+                </button>
+            </section>
+
+            <!-- RESUMEN -->
+            <section class="resumen-almacen">
+
+                <article class="tarjeta-resumen">
+                    <span>Total de almacenes</span>
+                    <strong id="total-almacenes">0</strong>
+                    <i class="fa-solid fa-warehouse"></i>
+                </article>
+
+                <article class="tarjeta-resumen">
+                    <span>Almacenes activos</span>
+                    <strong id="total-activos">0</strong>
+                    <i class="fa-solid fa-circle-check"></i>
+                </article>
+
+                <article class="tarjeta-resumen">
+                    <span>Almacenes inactivos</span>
+                    <strong id="total-inactivos">0</strong>
+                    <i class="fa-solid fa-circle-xmark" style="color: #d40000"></i>
+                </article>
+
+            </section>
+
+            <!-- FILTROS -->
+            <section class="panel-almacen">
+
+                <div class="filtros-titulo">
+                    <h3>
+                        <i class="fa-solid fa-filter"></i>
+                        Buscar almacenes
+                    </h3>
+
+                    <button type="button"
+                            id="btn-limpiar-filtros"
+                            class="btn-limpiar">
+                        Limpiar filtros
+                    </button>
+                </div>
+
+                <div class="filtros-almacen">
+
+                    <div class="campo-filtro filtro-busqueda">
+                        <label for="buscar-almacen">Buscar</label>
+                        <input type="search"
+                            id="buscar-almacen"
+                            placeholder="Nombre, descripción o dirección">
+                    </div>
+
+                    <div class="campo-filtro">
+                        <label for="filtro-estado">Estado</label>
+                        <select id="filtro-estado">
+                            <option value="">Todos los estados</option>
+                            <option value="Activo">Activo</option>
+                            <option value="Inactivo">Inactivo</option>
+                        </select>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- TABLA -->
+            <section class="panel-tabla-almacen">
+
+                <div class="tabla-encabezado">
+                    <div>
+                        <h3>Listado de almacenes</h3>
+                        <p id="texto-resultados">Total: 0 almacenes</p>
+                    </div>
+                </div>
+
+                <div class="tabla-scroll">
+
+                    <table class="tabla-almacen">
+
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Nombre</th>
+                                <th>Descripción</th>
+                                <th>Dirección</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="tabla-almacen">
+                            <!-- Registros generados con JavaScript -->
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <div class="nota-tabla">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Aquí puedes consultar, editar y cambiar el estado de los almacenes registrados.
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- MODAL PARA CREAR Y EDITAR ALMACENES -->
+        <div class="modal-almacen" id="modal-almacen" hidden>
+
+            <div class="modal-contenido">
+
+                <div class="modal-encabezado">
+                    <div>
+                        <h2 id="titulo-modal">Nuevo almacén</h2>
+                        <p>Ingresa los datos generales del almacén.</p>
+                    </div>
+
+                    <button type="button"
+                            class="btn-cerrar-modal"
+                            id="btn-cerrar-modal"
+                            aria-label="Cerrar">
+                        &times;
+                    </button>
+                </div>
+
+                <form id="form-almacen">
+
+                    <!-- Identificador para editar -->
+                    <input type="hidden" id="almacen-id" name="id_almacen">
+
+                    <div class="formulario-almacen">
+
+                        <div class="campo-formulario">
+                            <label for="almacen-nombre">Nombre *</label>
+                            <input type="text"
+                                id="almacen-nombre"
+                                name="nombre"
+                                maxlength="100"
+                                required
+                                placeholder="Ej. Almacén principal">
+                        </div>
+
+                        <div class="campo-formulario">
+                            <label for="almacen-direccion">Dirección</label>
+                            <input type="text"
+                                id="almacen-direccion"
+                                name="direccion"
+                                maxlength="200"
+                                placeholder="Dirección del almacén">
+                        </div>
+
+                        <div class="campo-formulario campo-descripcion">
+                            <label for="almacen-descripcion">Descripción</label>
+                            <textarea id="almacen-descripcion"
+                                    name="descripcion"
+                                    maxlength="200"
+                                    rows="3"
+                                    placeholder="Descripción del almacén"></textarea>
+                        </div>
+
+                        <div class="campo-formulario">
+                            <label for="almacen-estado">Estado *</label>
+                            <select id="almacen-estado"
+                                    name="estado"
+                                    required>
+                                <option value="Activo">Activo</option>
+                                <option value="Inactivo">Inactivo</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="modal-acciones">
+
+                        <button type="button"
+                                class="btn-cancelar"
+                                id="btn-cancelar-modal">
+                            Cancelar
+                        </button>
+
+                        <button type="submit" class="btn-guardar">
+                            <i class="fa-solid fa-floppy-disk"></i>
+                            Guardar
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+</body>
+</html>
