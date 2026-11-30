@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Métodos de pago | Inventario de Repuestos</title>
+
+    <link rel="stylesheet" href="../CSS/inicio.css">
+    <link rel="stylesheet" href="../CSS/menu.css">
+    <link rel="stylesheet" href="../CSS/metodospago.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="../JS/menu.js" defer></script>
+    <script src="../JS/metodospago.js" defer></script>
+</head>
+
+<body>
+
+    <!-- MENÚ LATERAL -->
+    <aside class="menu-lateral" id="menu-lateral">
+
+        <div class="menu-marca">
+            <br>
+            <img src="../IMG/Logo AVERAGE MYPE AHHH.png" alt="Logo AutoPartes">
+        </div>
+
+        <nav class="menu-navegacion">
+
+            <span class="menu-seccion">PRINCIPAL</span>
+
+            <a href="inicio.html" class="menu-enlace">
+                <i class="fa-solid fa-house"></i>
+                <span class="menu-texto">Inicio</span>
+            </a>
+
+            <span class="menu-seccion">ALMACÉN</span>
+
+            <div class="menu-grupo">
+                <a href="almacenes.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-warehouse"></i>
+                    <span class="menu-texto">Almacenes</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="ubicaciones.html" class="submenu-enlace">
+                        <i class="fa-regular fa-map"></i>
+                        <span>Ubicaciones</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="menu-grupo">
+                <a href="productos.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                    <span class="menu-texto">Productos</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="marcas.html" class="submenu-enlace">
+                        <i class="fa-solid fa-tags"></i>
+                        <span>Marcas</span>
+                    </a>
+
+                    <a href="categorias.html" class="submenu-enlace">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Categorías</span>
+                    </a>
+
+                    <a href="unidades.html" class="submenu-enlace">
+                        <i class="fa-solid fa-ruler-combined"></i>
+                        <span>Unidades de medida</span>
+                    </a>
+
+                    <a href="compatibilidad.html" class="submenu-enlace">
+                        <i class="fa-solid fa-industry"></i>
+                        <span>Vehículos compatibles</span>
+                    </a>
+                </div>
+            </div>
+
+            <span class="menu-seccion">OPERACIONES</span>
+
+            <div class="menu-grupo">
+                <a href="compras.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-cart-plus"></i>
+                    <span class="menu-texto">Compras</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="condicionpago.html" class="submenu-enlace">
+                        <i class="fa-solid fa-cash-register"></i>
+                        <span>Condición de pago</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="menu-grupo">
+                <a href="ventas.html" class="menu-enlace menu-enlace-submenu activo">
+                    <i class="fa-solid fa-tags"></i>
+                    <span class="menu-texto">Ventas</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="metodospago.html" class="submenu-enlace">
+                        <i class="fa-solid fa-wallet"></i>
+                        <span>Métodos de pago</span>
+                    </a>
+
+                    <a href="tipocomprobante.html" class="submenu-enlace">
+                        <i class="fa-solid fa-ticket"></i>
+                        <span>Tipos de comprobante</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="menu-grupo">
+                <a href="clientes.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-address-book"></i>
+                    <span class="menu-texto">Clientes</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="tipocliente.html" class="submenu-enlace">
+                        <i class="fa-regular fa-font-awesome"></i>
+                        <span>Tipos de cliente</span>
+                    </a>
+                </div>
+            </div>
+
+            <a href="proveedores.html" class="menu-enlace">
+                <i class="fa-solid fa-hand-holding-hand"></i>
+                <span class="menu-texto">Proveedores</span>
+            </a>
+
+            <span class="menu-seccion">CONTROL</span>
+
+            <a href="vehiculos.html" class="menu-enlace">
+                <i class="fa-solid fa-car"></i>
+                <span class="menu-texto">Vehículos</span>
+            </a>
+
+            <a href="movimientos.html" class="menu-enlace">
+                <i class="fa-solid fa-arrow-down-up-across-line"></i>
+                <span class="menu-texto">Kardex</span>
+            </a>
+
+            <a href="reportes.html" class="menu-enlace">
+                <i class="fa-solid fa-chart-column"></i>
+                <span class="menu-texto">Reportes</span>
+            </a>
+
+            <div class="menu-grupo">
+                <a href="empleados.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-users"></i>
+                    <span class="menu-texto">Empleados</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="roles.html" class="submenu-enlace">
+                        <i class="fa-solid fa-user-shield"></i>
+                        <span>Roles</span>
+                    </a>
+                </div>
+            </div>
+
+        </nav>
+    </aside>
+
+    <!-- ZONA PRINCIPAL -->
+    <div class="zona-principal">
+
+        <header class="barra-superior">
+            <button type="button" class="btn-menu" id="btn-menu"
+                    aria-label="Contraer menú" aria-expanded="true">☰</button>
+
+            <div class="barra-titulo">
+                <h1>Ventas</h1>
+            </div>
+
+            <div class="barra-derecha">
+                <div class="usuario-info">
+                    <div class="usuario-datos">
+                        <strong>Shelviert Salas</strong>
+                        <span>Administrador</span>
+                    </div>
+                </div>
+                <a href="../index.html" class="btn-cerrar-sesion">Salir</a>
+            </div>
+        </header>
+
+    <main class="contenido-pagina catalogo-pagina">
+
+    <section class="catalogo-encabezado">
+        <div>
+            <h2>Gestión de métodos de pago</h2>
+            <p>Administra los métodos de pago disponibles para las operaciones de venta.</p>
+        </div>
+
+        <button type="button" class="btn-principal" id="btn-nuevo-metodo">
+            <i class="fa-solid fa-plus"></i>
+            Nuevo método
+        </button>
+    </section>
+
+    <section class="catalogo-resumen">
+
+        <article class="tarjeta-resumen">
+            <span>Total de métodos</span>
+            <strong id="total-metodos">0</strong>
+            <i class="fa-solid fa-wallet"></i>
+        </article>
+
+        <article class="tarjeta-resumen tarjeta-activos">
+            <span>Métodos activos</span>
+            <strong id="metodos-activos">0</strong>
+            <i class="fa-solid fa-circle-check"></i>
+        </article>
+
+        <article class="tarjeta-resumen tarjeta-inactivos">
+            <span>Métodos inactivos</span>
+            <strong id="metodos-inactivos">0</strong>
+            <i class="fa-solid fa-circle-xmark"></i>
+        </article>
+
+    </section>
+
+    <section class="panel-catalogo">
+
+        <div class="catalogo-filtros-encabezado">
+            <h3><i class="fa-solid fa-filter"></i> Filtrar métodos</h3>
+
+            <button type="button" class="btn-limpiar" id="btn-limpiar">
+                Limpiar filtros
+            </button>
+        </div>
+
+        <div class="catalogo-filtros">
+
+            <div class="campo-catalogo">
+                <label for="buscar-metodo">Buscar</label>
+                <input type="search" id="buscar-metodo"
+                       placeholder="Buscar método de pago...">
+            </div>
+
+            <div class="campo-catalogo">
+                <label for="filtro-estado">Estado</label>
+                <select id="filtro-estado">
+                    <option value="">Todos</option>
+                    <option value="Activo">Activo</option>
+                    <option value="Inactivo">Inactivo</option>
+                </select>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="panel-tabla-catalogo">
+
+        <div class="encabezado-tabla-catalogo">
+            <div>
+                <h3>Listado de métodos de pago</h3>
+                <p id="texto-resultados">Cargando métodos...</p>
+            </div>
+        </div>
+
+        <div class="tabla-scroll">
+            <table class="tabla-catalogo">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre del método</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tabla-metodos"></tbody>
+            </table>
+        </div>
+
+        <div class="nota-catalogo">
+            <i class="fa-solid fa-circle-info"></i>
+            Los registros de esta versión son demostrativos y se pierden al recargar la página.
+        </div>
+
+    </section>
+
+</main>
+
+<!-- MODAL MÉTODO DE PAGO -->
+<div class="modal-catalogo" id="modal-metodo" hidden>
+
+    <div class="contenido-modal-catalogo">
+
+        <div class="encabezado-modal-catalogo">
+            <div>
+                <h2 id="titulo-modal">Nuevo método de pago</h2>
+                <p>Completa los datos del método de pago.</p>
+            </div>
+
+            <button type="button" class="cerrar-modal" id="cerrar-modal">
+                ×
+            </button>
+        </div>
+
+        <form id="form-metodo">
+
+            <div class="campos-modal-catalogo">
+
+                <div class="campo-catalogo">
+                    <label for="nombre-metodo">Nombre del método</label>
+                    <input type="text" id="nombre-metodo"
+                           maxlength="40"
+                           placeholder="Ej. Efectivo" required>
+                </div>
+
+                <div class="campo-catalogo">
+                    <label for="estado-metodo">Estado</label>
+                    <select id="estado-metodo" required>
+                        <option value="Activo">Activo</option>
+                        <option value="Inactivo">Inactivo</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="acciones-modal-catalogo">
+
+                <button type="button" class="btn-cancelar"
+                        id="cancelar-modal">
+                    Cancelar
+                </button>
+
+                <button type="submit" class="btn-guardar">
+                    <i class="fa-solid fa-check"></i>
+                    Guardar método
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

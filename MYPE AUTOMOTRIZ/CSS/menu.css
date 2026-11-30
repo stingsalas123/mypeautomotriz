@@ -1,0 +1,430 @@
+/* MENÚ LATERAL */
+
+.menu-lateral {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 1000;
+
+    display: flex;
+    flex-direction: column;
+
+    width: var(--ancho-menu);
+    background: var(--menu-fondo);
+    color: white;
+
+    direction: rtl;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    transition: width 0.3s ease, transform 0.3s ease;
+}
+
+
+/* Mantener el contenido normal */
+.menu-lateral {
+    direction: rtl;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.menu-lateral > * {
+    direction: ltr;
+}
+
+/* Barra de desplazamiento a la izquierda */
+.menu-lateral::-webkit-scrollbar {
+    width: 6px;
+}
+
+.menu-lateral::-webkit-scrollbar-thumb {
+    background: #555b66;
+}
+
+.menu-lateral::-webkit-scrollbar-thumb:hover {
+    background: #858d9b;
+}
+
+.menu-lateral::-webkit-scrollbar-track {
+    background: var(--menu-fondo);
+}
+.menu-marca {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 75px;
+    padding: 12px;
+    border-bottom: 1px solid #30343d#30343d;
+}
+
+.menu-marca img {
+    display: block;
+    width: 100%;
+    max-width: 230px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.menu-marca-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    white-space: nowrap;
+}
+
+.menu-marca-texto strong {
+    font-size: 17px;
+}
+
+.menu-marca-texto span {
+    font-size: 11px;
+    color: #a0a7b5;
+}
+
+.menu-seccion {
+    display: block;
+    margin: 17px 10px 9px;
+
+    color: #858d9b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+}
+
+.menu-enlace {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    min-height: 45px;
+    margin-bottom: 5px;
+    padding: 0 13px;
+    color: #c3c8d1;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: background 0.2s, color 0.2s;
+}
+
+.menu-enlace:hover {
+    background: var(--menu-hover);
+    color: white;
+}
+
+/* ENLACE PRINCIPAL SELECCIONADO */
+.menu-enlace.activo {
+    background: var(--rojo);
+    color: white;
+}
+
+/* PRINCIPAL QUE CONTIENE LA PÁGINA ACTUAL */
+.menu-enlace.contenedor-activo {
+    background: #343943;
+    color: white;
+    border-left: 4px solid var(--rojo);
+    padding-left: 9px;
+}
+
+.submenu-enlace.activo {
+    background: var(--rojo);
+}
+
+.submenu-enlace.activo i{
+    color: white !important;
+}
+
+.submenu-enlace.activo span{
+    color: white !important;
+}
+
+.menu-icono {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 22px;
+    flex-shrink: 0;
+    font-size: 22px;
+}
+
+/* BARRA SUPERIOR */
+
+.barra-superior {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    min-height: 82px;
+    padding: 12px 30px;
+
+    background: var(--blanco);
+    border-bottom: 1px solid var(--borde);
+}
+
+.btn-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    background-color: white;
+    color: black;
+    border: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.barra-titulo {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.barra-subtitulo {
+    color: var(--texto-secundario);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.barra-titulo h1 {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 650;
+}
+
+.barra-derecha {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-left: auto;
+}
+
+.usuario-info {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.usuario-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+    background: #ffe4e4;
+    color: var(--rojo);
+    font-weight: 700;
+}
+
+.usuario-datos {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.usuario-datos strong {
+    font-size: 12px;
+}
+
+.usuario-datos span {
+    color: var(--texto-secundario);
+    font-size: 11px;
+}
+
+.btn-cerrar-sesion {
+    padding: 9px 13px;
+    border: 1px solid var(--borde);
+    border-radius: 7px;
+
+    color: var(--texto);
+    background: white;
+    text-decoration: none;
+    font-size: 12px;
+
+    transition: all 0.2s;
+}
+
+.btn-cerrar-sesion:hover {
+    color: var(--rojo);
+    border-color: var(--rojo);
+}
+
+/* MENÚ CONTRAÍDO */
+
+body.menu-contraido .menu-lateral {
+    width: 76px;
+}
+
+body.menu-contraido .zona-principal {
+    margin-left: 76px;
+}
+
+body.menu-contraido .menu-marca {
+    justify-content: center;
+    padding: 12px;
+}
+
+body.menu-contraido .menu-marca-texto,
+body.menu-contraido .menu-texto,
+body.menu-contraido .menu-seccion {
+    display: none;
+}
+
+body.menu-contraido .menu-enlace {
+    justify-content: center;
+    padding: 0;
+}
+
+body.menu-contraido .menu-pie {
+    justify-content: center;
+    padding: 0;
+}
+
+
+
+/* ==============================
+   SUBMENÚS LATERALES
+============================== */
+
+.menu-grupo {
+    position: relative;
+    width: 100%;
+}
+
+.menu-enlace-submenu {
+    position: relative;
+    width: 100%;
+}
+
+.menu-flecha {
+    margin-left: auto;
+    font-size: 21px;
+    transition: transform 0.16s ease;
+}
+
+.menu-subopciones {
+    position: fixed;
+    top: 0;
+    left: 260px;
+    z-index: 9999;
+
+    width: 220px;
+    padding: 0;
+    background: var(--menu-fondo);
+
+    border: none;
+    border-radius: 0;
+    box-shadow: 5px 5px 14px rgba(0, 0, 0, 0.20);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateX(-5px);
+
+    transition: opacity 0.14s ease, transform 0.14s ease,
+                visibility 0.14s;
+}
+
+.menu-grupo:hover > .menu-subopciones,
+.menu-grupo:focus-within > .menu-subopciones {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateX(0);
+}
+
+/* Cada subopción mide lo mismo que el botón principal */
+.submenu-enlace {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    width: 100%;
+    height: 45px;
+    min-height: 45px;
+    padding: 0 13px;
+
+    color: #c3c8d1;
+    background: var(--menu-fondo);
+    text-decoration: none;
+    font-size: 13px;
+    white-space: nowrap;
+
+    border: none;
+    border-radius: 0;
+
+    transition: background 0.14s ease, color 0.14s ease;
+}
+
+.submenu-enlace i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 22px;
+    flex-shrink: 0;
+
+    color: var(--rojo-hover);
+    font-size: 15px;
+}
+
+.submenu-enlace:hover,
+.submenu-enlace:focus-visible {
+    background: var(--menu-hover);
+    color: white;
+    outline: none;
+}
+
+/* Flecha */
+.menu-grupo:hover .menu-flecha,
+.menu-grupo:focus-within .menu-flecha {
+    transform: rotate(90deg);
+    color: white;
+}
+
+/* Menú contraído */
+body.menu-contraido .menu-subopciones {
+    left: 100%;
+    top: 0;
+}
+
+body.menu-contraido .menu-enlace-submenu .menu-flecha {
+    display: none;
+}
+
+/* En móvil, conserva la posición del submenú */
+@media (max-width: 700px) {
+    body.menu-contraido .menu-enlace-submenu .menu-flecha {
+        display: inline;
+    }
+}
+
+/* En móvil, el menú funciona como panel lateral */
+@media (max-width: 700px) {
+    body.menu-contraido .menu-enlace-submenu {
+        justify-content: flex-start;
+        padding: 0 13px;
+    }
+
+    body.menu-contraido .menu-enlace-submenu .menu-flecha {
+        display: inline;
+    }
+
+    .menu-subopciones {
+        left: calc(100% + 5px);
+        width: 210px;
+    }
+}

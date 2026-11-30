@@ -1,0 +1,600 @@
+
+/* ============================================
+   PÁGINA DE MOVIMIENTOS
+============================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+.movimientos-pagina {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 25px;
+    color: #252a34;
+    min-width: 0;
+    width: 100%;
+}
+
+.encabezado-movimientos,
+.tabla-encabezado,
+.filtros-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.encabezado-movimientos {
+    flex-wrap: wrap;
+}
+
+.encabezado-movimientos h2,
+.tabla-encabezado h3,
+.filtros-titulo h3 {
+    margin: 0 0 6px;
+}
+
+.encabezado-movimientos p,
+.tabla-encabezado p {
+    margin: 0;
+    color: #727987;
+    font-size: 14px;
+}
+
+/* ============================================
+   TARJETAS DE RESUMEN
+============================================ */
+
+.resumen-movimientos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.tarjeta-resumen {
+    position: relative;
+    background: white;
+    border: 1px solid #e1e4e9;
+    border-left: 4px solid #30343d;
+    padding: 19px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.tarjeta-resumen span {
+    color: #687080;
+    font-size: 14px;
+}
+
+.tarjeta-resumen strong {
+    font-size: 27px;
+}
+
+.tarjeta-resumen > i {
+    position: absolute;
+    right: 20px;
+    top: 23px;
+    font-size: 23px;
+    color: #30343d;
+    opacity: 0.7;
+}
+
+.tarjeta-resumen:nth-child(2) {
+    border-left-color: #03c70c;
+}
+
+.tarjeta-resumen:nth-child(2) > i {
+    color: #03c70c;
+}
+
+.tarjeta-resumen:nth-child(3) {
+    border-left-color: #d40000;
+}
+
+.tarjeta-resumen:nth-child(3) > i {
+    color: #d40000;
+}
+
+/* ============================================
+   PANELES Y FILTROS
+============================================ */
+
+.panel-movimientos,
+.panel-tabla-movimientos {
+    background: white;
+    border: 1px solid #e0e3e8;
+    min-width: 0;
+    width: 100%;
+}
+
+.panel-movimientos {
+    padding: 20px;
+}
+
+.filtros-titulo {
+    margin-bottom: 20px;
+}
+
+.filtros-titulo h3 {
+    font-size: 16px;
+}
+
+.filtros-titulo h3 i {
+    color: #d40000;
+    margin-right: 7px;
+}
+
+.btn-limpiar {
+    border: 1px solid #d8dce3;
+    background: white;
+    padding: 8px 12px;
+    cursor: pointer;
+    color: #555e6d;
+    border-radius: 4px;
+}
+
+.btn-limpiar:hover {
+    background: #f1f3f6;
+}
+
+.filtros-movimientos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.campo-filtro {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.campo-filtro label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #424956;
+}
+
+.campo-filtro input,
+.campo-filtro select {
+    width: 100%;
+    min-width: 0;
+    height: 40px;
+    padding: 0 10px;
+    border: 1px solid #d8dce3;
+    background: white;
+    color: #303642;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+    border-radius: 3px;
+}
+
+.campo-filtro input:focus,
+.campo-filtro select:focus {
+    border-color: #d40000;
+    box-shadow: 0 0 0 2px rgba(212, 0, 0, 0.09);
+}
+
+.filtro-busqueda {
+    grid-column: span 2;
+}
+
+/* ============================================
+   LEYENDA DE MOVIMIENTOS
+============================================ */
+
+.leyenda-movimientos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-top: 1px solid #eceef1;
+    margin-top: 20px;
+    padding-top: 15px;
+}
+
+.leyenda-movimientos span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    color: #626a78;
+}
+
+.indicador {
+    width: 11px;
+    height: 11px;
+    display: inline-block;
+}
+
+.indicador.entrada {
+    background: #d7eadc;
+    border: 1px solid #21834b;
+}
+
+.indicador.salida {
+    background: #ffd8d8;
+    border: 1px solid #d40000;
+}
+
+/* ============================================
+   TABLA DE MOVIMIENTOS
+============================================ */
+
+.tabla-encabezado {
+    padding: 20px;
+    background-color: #252a34;
+    color: white;
+}
+
+.tabla-encabezado h3 {
+    font-size: 17px;
+}
+
+.tabla-encabezado p {
+    color: #c4c8d0;
+}
+
+.tabla-scroll {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.tabla-movimientos {
+    width: 100%;
+    min-width: 1150px;
+    border-collapse: collapse;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.tabla-movimientos th {
+    background-color: #d40000;
+    color: white;
+    font-size: 12px;
+    text-align: left;
+    padding: 14px 12px;
+    border-bottom: 1px solid #c00000;
+    font-weight: 600;
+}
+
+.tabla-movimientos td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #e9ebef;
+    vertical-align: middle;
+}
+
+.fila-movimiento {
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.fila-movimiento:hover {
+    background: #f7f8fa;
+}
+
+.fila-movimiento:focus {
+    outline: 2px solid #d40000;
+    outline-offset: -2px;
+}
+
+.fila-movimiento.tipo-entrada {
+    background: #f5fbf6;
+}
+
+.fila-movimiento.tipo-entrada:hover {
+    background: #eaf6ed;
+}
+
+.fila-movimiento.tipo-salida {
+    background: #fff7f7;
+}
+
+.fila-movimiento.tipo-salida:hover {
+    background: #ffeded;
+}
+
+.col-expandir {
+    width: 35px;
+}
+
+.btn-expandir {
+    width: 26px;
+    height: 26px;
+    background: transparent;
+    border: 1px solid #d8dce3;
+    cursor: pointer;
+    color: #545d6c;
+}
+
+.btn-expandir i {
+    transition: transform 0.2s;
+}
+
+.btn-expandir[aria-expanded="true"] i {
+    transform: rotate(90deg);
+}
+
+.id-movimiento {
+    font-weight: 700;
+    color: #555e6d;
+}
+
+.fecha-movimiento {
+    color: #424956;
+}
+
+.fecha-movimiento strong {
+    display: block;
+    font-weight: 600;
+}
+
+.fecha-movimiento span {
+    display: block;
+    font-size: 11px;
+    color: #858c98;
+    margin-top: 4px;
+}
+
+.producto-movimiento {
+    font-weight: 600;
+    color: #272d37;
+}
+
+.sku-movimiento {
+    display: block;
+    font-size: 11px;
+    color: #858c98;
+    margin-top: 4px;
+}
+
+.ubicacion-movimiento {
+    color: #424956;
+}
+
+.ubicacion-movimiento span {
+    display: block;
+    font-size: 11px;
+    color: #858c98;
+    margin-top: 4px;
+}
+
+.empleado-movimiento {
+    color: #424956;
+    font-weight: 500;
+}
+
+.badge-tipo {
+    display: inline-block;
+    padding: 5px 9px;
+    font-size: 11px;
+    font-weight: 700;
+    border: 1px solid;
+}
+
+.badge-tipo.entrada {
+    color: #247342;
+    background: #e8f5ec;
+    border-color: #b8dec4;
+}
+
+.badge-tipo.salida {
+    color: #c40000;
+    background: #fff0f0;
+    border-color: #efbcbc;
+}
+
+.motivo-movimiento {
+    color: #424956;
+}
+
+.cantidad-movimiento {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.cantidad-movimiento.entrada {
+    color: #21834b;
+}
+
+.cantidad-movimiento.salida {
+    color: #c40000;
+}
+
+/* ============================================
+   DETALLE DEL MOVIMIENTO
+============================================ */
+
+.fila-detalle td {
+    padding: 0;
+    background: #f6f7f9;
+    white-space: normal;
+}
+
+.detalle-movimiento {
+    padding: 18px 28px 20px 55px;
+    border-left: 3px solid #d40000;
+}
+
+.detalle-movimiento h4 {
+    margin: 0 0 15px;
+    font-size: 13px;
+    color: #303642;
+}
+
+.datos-detalle-movimiento {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    max-width: 950px;
+}
+
+.dato-movimiento {
+    background: white;
+    border: 1px solid #e3e6eb;
+    padding: 12px;
+    min-width: 0;
+}
+
+.dato-movimiento span {
+    display: block;
+    color: #858c98;
+    font-size: 11px;
+    margin-bottom: 6px;
+}
+
+.dato-movimiento strong {
+    display: block;
+    color: #353b46;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.observacion-movimiento {
+    grid-column: 1 / -1;
+}
+
+.observacion-movimiento strong {
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.tabla-vacia {
+    text-align: center;
+    padding: 35px !important;
+    color: #727987;
+}
+
+.nota-tabla {
+    padding: 13px 18px;
+    border-top: 1px solid #e7e9ed;
+    font-size: 12px;
+    color: #6e7684;
+}
+
+.nota-tabla i {
+    margin-right: 5px;
+    color: #6b7e9e;
+}
+
+/* ============================================
+   RESPONSIVE
+============================================ */
+
+@media (max-width: 1100px) {
+    .filtros-movimientos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .resumen-movimientos {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .movimientos-pagina {
+        padding: 15px;
+        gap: 16px;
+    }
+
+    .encabezado-movimientos {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .resumen-movimientos {
+        grid-template-columns: 1fr;
+    }
+
+    .filtros-movimientos {
+        grid-template-columns: 1fr;
+    }
+
+    .filtro-busqueda {
+        grid-column: auto;
+    }
+
+    .filtros-titulo {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .detalle-movimiento {
+        padding: 15px;
+    }
+
+    .datos-detalle-movimiento {
+        grid-template-columns: 1fr;
+    }
+
+    .observacion-movimiento {
+        grid-column: auto;
+    }
+}
+
+/* ============================================
+   MOTIVOS DE MOVIMIENTOS
+============================================ */
+
+.motivo-movimiento {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 11px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Compra */
+
+.motivo-compra {
+    color: #16803c;
+    background: #e5f7eb;
+}
+
+/* Venta */
+
+.motivo-venta {
+    color: #dc2626;
+    background: #feecec;
+}
+
+/* Ajuste de stock - Entrada */
+
+.motivo-ajuste-entrada {
+    color: #16803c;
+    background: #dcfce7;
+    border: 1px solid #86efac;
+}
+
+/* Ajuste de stock - Salida */
+
+.motivo-ajuste-salida {
+    color: #dc2626;
+    background: #fee2e2;
+    border: 1px solid #fca5a5;
+}
+
+/* Traslado de ubicación */
+
+.motivo-traslado {
+    color: #2563eb;
+    background: #dbeafe;
+    border: 1px solid #93c5fd;
+}
+
+/* Otros motivos */
+
+.motivo-otro {
+    color: #64748b;
+    background: #f1f5f9;
+}
+

@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ventas | Inventario de Repuestos</title>
+
+    <link rel="stylesheet" href="../CSS/inicio.css">
+    <link rel="stylesheet" href="../CSS/menu.css">
+    <link rel="stylesheet" href="../CSS/ventas.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="../JS/menu.js" defer></script>
+    <script src="../JS/ventas.js" defer></script>
+</head>
+<body>
+
+    <!-- MENÚ LATERAL -->
+    <aside class="menu-lateral" id="menu-lateral">
+
+        <div class="menu-marca">
+            <br>
+            <img src="../IMG/Logo AVERAGE MYPE AHHH.png" alt="Logo AutoPartes">
+        </div>
+
+        <nav class="menu-navegacion">
+
+            <span class="menu-seccion">PRINCIPAL</span>
+
+            <a href="inicio.html" class="menu-enlace">
+                <i class="fa-solid fa-house"></i>
+                <span class="menu-texto">Inicio</span>
+            </a>
+
+            <span class="menu-seccion">ALMACÉN</span>
+
+            <div class="menu-grupo">
+                <a href="almacenes.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-warehouse"></i>
+                    <span class="menu-texto">Almacenes</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="ubicaciones.html" class="submenu-enlace">
+                        <i class="fa-regular fa-map"></i>
+                        <span>Ubicaciones</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="menu-grupo">
+                <a href="productos.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                    <span class="menu-texto">Productos</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="marcas.html" class="submenu-enlace">
+                        <i class="fa-solid fa-tags"></i>
+                        <span>Marcas</span>
+                    </a>
+
+                    <a href="categorias.html" class="submenu-enlace">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Categorías</span>
+                    </a>
+
+                    <a href="unidades.html" class="submenu-enlace">
+                        <i class="fa-solid fa-ruler-combined"></i>
+                        <span>Unidades de medida</span>
+                    </a>
+
+                    <a href="compatibilidad.html" class="submenu-enlace">
+                        <i class="fa-solid fa-industry"></i>
+                        <span>Vehículos compatibles</span>
+                    </a>
+                </div>
+            </div>
+
+            <span class="menu-seccion">OPERACIONES</span>
+
+            <div class="menu-grupo">
+                <a href="compras.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-cart-plus"></i>
+                    <span class="menu-texto">Compras</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="condicionpago.html" class="submenu-enlace">
+                        <i class="fa-solid fa-cash-register"></i>
+                        <span>Condición de pago</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="menu-grupo">
+                <a href="ventas.html" class="menu-enlace menu-enlace-submenu activo">
+                    <i class="fa-solid fa-tags"></i>
+                    <span class="menu-texto">Ventas</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="metodospago.html" class="submenu-enlace">
+                        <i class="fa-solid fa-wallet"></i>
+                        <span>Métodos de pago</span>
+                    </a>
+
+                    <a href="tipocomprobante.html" class="submenu-enlace">
+                        <i class="fa-solid fa-ticket"></i>
+                        <span>Tipos de comprobante</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="menu-grupo">
+                <a href="clientes.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-address-book"></i>
+                    <span class="menu-texto">Clientes</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="tipocliente.html" class="submenu-enlace">
+                        <i class="fa-regular fa-font-awesome"></i>
+                        <span>Tipos de cliente</span>
+                    </a>
+                </div>
+            </div>
+
+            <a href="proveedores.html" class="menu-enlace">
+                <i class="fa-solid fa-hand-holding-hand"></i>
+                <span class="menu-texto">Proveedores</span>
+            </a>
+
+            <span class="menu-seccion">CONTROL</span>
+
+            <a href="vehiculos.html" class="menu-enlace">
+                <i class="fa-solid fa-car"></i>
+                <span class="menu-texto">Vehículos</span>
+            </a>
+
+            <a href="movimientos.html" class="menu-enlace">
+                <i class="fa-solid fa-arrow-down-up-across-line"></i>
+                <span class="menu-texto">Kardex</span>
+            </a>
+
+            <a href="reportes.html" class="menu-enlace">
+                <i class="fa-solid fa-chart-column"></i>
+                <span class="menu-texto">Reportes</span>
+            </a>
+
+            <div class="menu-grupo">
+                <a href="empleados.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-users"></i>
+                    <span class="menu-texto">Empleados</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="roles.html" class="submenu-enlace">
+                        <i class="fa-solid fa-user-shield"></i>
+                        <span>Roles</span>
+                    </a>
+                </div>
+            </div>
+
+        </nav>
+    </aside>
+
+    <!-- ZONA PRINCIPAL -->
+    <div class="zona-principal">
+
+        <header class="barra-superior">
+            <button type="button" class="btn-menu" id="btn-menu"
+                    aria-label="Contraer menú" aria-expanded="true">☰</button>
+
+            <div class="barra-titulo">
+                <h1>Ventas</h1>
+            </div>
+
+            <div class="barra-derecha">
+                <div class="usuario-info">
+                    <div class="usuario-datos">
+                        <strong>Shelviert Salas</strong>
+                        <span>Administrador</span>
+                    </div>
+                </div>
+                <a href="../index.html" class="btn-cerrar-sesion">Salir</a>
+            </div>
+        </header>
+
+        <main class="contenido-pagina ventas-pagina">
+
+            <section class="encabezado-ventas">
+                <div>
+                    <h2>Gestión de ventas</h2>
+                    <p>Registra ventas, consulta comprobantes e imprime los documentos.</p>
+                </div>
+
+                <button type="button" class="btn-nueva-venta" id="btn-nueva-venta">
+                    <i class="fa-solid fa-plus"></i>
+                    Nueva venta
+                </button>
+            </section>
+
+            <section class="resumen-ventas">
+                <article class="tarjeta-resumen-venta-total">
+                    <span>Total de ventas</span>
+                    <strong id="total-ventas">0</strong>
+                    <i class="fa-solid fa-receipt"></i>
+                </article>
+
+                <article class="tarjeta-resumen-venta-registrada">
+                    <span>Ventas registradas</span>
+                    <strong id="ventas-registradas">0</strong>
+                    <i class="fa-solid fa-circle-check"></i>
+                </article>
+
+                <article class="tarjeta-resumen-venta-vendido">
+                    <span>Importe vendido</span>
+                    <strong id="importe-vendido">S/ 0.00</strong>
+                    <i class="fa-solid fa-money-bill-wave"></i>
+                </article>
+            </section>
+
+            <section class="panel-ventas">
+                <div class="ventas-filtros-encabezado">
+                    <h3><i class="fa-solid fa-filter"></i> Filtrar ventas</h3>
+                    <button type="button" class="btn-limpiar-ventas"
+                            id="btn-limpiar-filtros">Limpiar filtros</button>
+                </div>
+
+                <div class="filtros-ventas">
+                    <div class="campo-venta filtro-venta-busqueda">
+                        <label for="buscar-venta">Buscar</label>
+                        <input type="search" id="buscar-venta"
+                               placeholder="N.º de venta, comprobante o cliente">
+                    </div>
+
+                    <div class="campo-venta">
+                        <label for="filtro-comprobante">Comprobante</label>
+                        <select id="filtro-comprobante">
+                            <option value="">Todos</option>
+                            <option value="Boleta">Boleta</option>
+                            <option value="Factura">Factura</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-venta">
+                        <label for="filtro-estado-venta">Estado</label>
+                        <select id="filtro-estado-venta">
+                            <option value="">Todos</option>
+                            <option value="Registrada">Registrada</option>
+                            <option value="Anulada">Anulada</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-venta">
+                        <label for="filtro-fecha-venta">Fecha</label>
+                        <input type="date" id="filtro-fecha-venta">
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel-tabla-ventas">
+                <div class="encabezado-tabla-ventas">
+                    <div>
+                        <h3>Listado de ventas</h3>
+                        <p id="texto-resultados-ventas">Cargando ventas...</p>
+                    </div>
+                </div>
+
+                <div class="tabla-scroll">
+                    <table class="tabla-ventas">
+                        <thead>
+                            <tr>
+                                <th>N.º</th>
+                                <th>Fecha</th>
+                                <th>Cliente</th>
+                                <th>Empleados</th>
+                                <th>Comprobante</th>
+                                <th>Condición de pago</th>
+                                <th>Método de pago</th>
+                                <th>Total</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabla-ventas"></tbody>
+                    </table>
+                </div>
+
+                <div class="nota-ventas">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Los registros de esta versión son demostrativos y se pierden al recargar la página.
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- MODAL NUEVA VENTA -->
+    <div class="modal-venta" id="modal-venta" hidden>
+        <div class="contenido-modal-venta modal-venta-amplio">
+
+            <div class="encabezado-modal-venta">
+                <div>
+                    <h2>Nueva venta</h2>
+                    <p>Completa los datos y agrega los productos vendidos.</p>
+                </div>
+
+                <button type="button" class="cerrar-modal-venta"
+                        id="cerrar-modal-venta" aria-label="Cerrar">×</button>
+            </div>
+
+            <form id="form-venta">
+
+                <div class="datos-venta-grid">
+
+                    <div class="campo-venta">
+                        <label for="venta-cliente-busqueda">Cliente</label>
+
+                        <div class="cliente-selector-venta">
+                            <div class="cliente-buscador-contenedor">
+                                <input
+                                    type="text"
+                                    id="venta-cliente-busqueda"
+                                    placeholder="Buscar por nombre o documento..."
+                                    autocomplete="off"
+                                >
+
+                                <input
+                                    type="hidden"
+                                    id="venta-cliente"
+                                    value=""
+                                >
+
+                                <div
+                                    class="cliente-resultados"
+                                    id="cliente-resultados"
+                                ></div>
+                            </div>
+
+                            <button
+                                type="button"
+                                class="btn-nuevo-cliente-venta"
+                                id="btn-nuevo-cliente-venta"
+                            >
+                                <i class="fas fa-user-plus"></i>
+                                Nuevo cliente
+                            </button>
+                        </div>
+
+                        <small>
+                            Puedes buscar un cliente registrado o dejarlo vacío para una venta general.
+                        </small>
+                    </div>
+
+                    <div class="campo-venta">
+                        <label for="venta-comprobante">Tipo de comprobante</label>
+                        <select id="venta-comprobante" required>
+                            <option value="Boleta">Boleta</option>
+                            <option value="Factura">Factura</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-venta">
+                        <label for="venta-condicion">Condición de pago</label>
+                        <select id="venta-condicion" required>
+                            <option value="">Seleccionar condición</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-venta">
+                        <label for="venta-metodo">Método de pago</label>
+                        <select id="venta-metodo">
+                            <option value="">No especificado</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-venta campo-venta-completo">
+                        <small>
+                            La serie y el número del comprobante se asignarán automáticamente
+                            al registrar la venta.
+                        </small>
+                    </div>
+
+                    <div class="campo-venta campo-venta-completo">
+                        <label for="venta-observaciones">Observaciones</label>
+                        <textarea id="venta-observaciones" maxlength="300"
+                                  rows="2" placeholder="Observaciones opcionales"></textarea>
+                    </div>
+
+                </div>
+
+                <div class="seccion-productos-venta">
+                    <h3><i class="fa-solid fa-boxes-stacked"></i> Productos de la venta</h3>
+
+                    <div class="agregar-producto-venta">
+
+                        <div class="campo-venta">
+                            <label for="producto-venta">Producto</label>
+                            <select id="producto-venta">
+                                <option value="">Seleccionar producto</option>
+                            </select>
+                        </div>
+
+                        <div class="campo-venta">
+                            <label for="ubicacion-venta">Ubicación de salida</label>
+                            <select id="ubicacion-venta" disabled>
+                                <option value="">Seleccionar ubicación</option>
+                            </select>
+                        </div>
+
+                        <div class="campo-venta">
+                            <label for="cantidad-venta">Cantidad</label>
+                            <input type="number" id="cantidad-venta"
+                                   min="0.001" step="0.001" value="1">
+                        </div>
+
+                        <div class="campo-venta">
+                            <label for="precio-venta">Precio unitario (S/)</label>
+                            <input type="number" id="precio-venta"
+                                   min="0" step="0.01" readonly>
+                        </div>
+
+                        <button type="button" id="btn-agregar-producto"
+                                class="btn-agregar-producto">
+                            <i class="fa-solid fa-plus"></i> Agregar
+                        </button>
+
+                    </div>
+
+                    <div class="tabla-scroll">
+                        <table class="tabla-detalle-venta">
+                            <thead>
+                                <tr>
+                                    <th>Producto</th>
+                                    <th>Ubicación</th>
+                                    <th>Cantidad</th>
+                                    <th>Precio unitario</th>
+                                    <th>Subtotal</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="detalle-productos-venta">
+                                <tr>
+                                    <td colspan="6" class="tabla-venta-vacia">
+                                        Agrega al menos un producto.
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="total-venta">
+                        <span>Total de la venta</span>
+                        <strong id="total-venta-modal">S/ 0.00</strong>
+                    </div>
+
+                </div>
+
+                <div class="acciones-modal-venta">
+                    <button type="button" class="btn-cancelar-venta"
+                            id="cancelar-modal-venta">Cancelar</button>
+
+                    <button type="submit" class="btn-guardar-venta">
+                        <i class="fa-solid fa-check"></i> Registrar venta
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL REGISTRO RÁPIDO DE CLIENTE -->
+    <div class="modal-venta" id="modal-cliente-venta" hidden>
+        <div class="contenido-modal-venta modal-cliente-rapido">
+
+            <div class="encabezado-modal-venta">
+                <div>
+                    <h2>Nuevo cliente</h2>
+                    <p>Registra los datos básicos del cliente.</p>
+                </div>
+
+                <button type="button" class="cerrar-modal-venta"
+                        id="cerrar-modal-cliente" aria-label="Cerrar">×</button>
+            </div>
+
+            <form id="form-cliente-venta">
+
+                <div class="datos-venta-grid">
+
+                    <div class="campo-venta">
+                        <label for="cliente-tipo">Tipo de cliente</label>
+                        <select id="cliente-tipo" required>
+                            <option value="">Seleccionar tipo</option>
+                            <option value="Persona natural">Persona natural</option>
+                            <option value="Empresa">Empresa</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-venta">
+                        <label for="cliente-tipo-documento">Tipo de documento</label>
+                        <select id="cliente-tipo-documento" required>
+                            <option value="">Seleccionar documento</option>
+                            <option value="DNI">DNI</option>
+                            <option value="RUC">RUC</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-venta campo-venta-completo">
+                        <label for="cliente-documento">Número de documento</label>
+                        <input type="text" id="cliente-documento"
+                               maxlength="11" inputmode="numeric"
+                               placeholder="Ingresa el número de documento" required>
+                    </div>
+
+                    <div class="campo-venta campo-venta-completo">
+                        <label for="cliente-nombre">Nombre o razón social</label>
+                        <input type="text" id="cliente-nombre"
+                               maxlength="150"
+                               placeholder="Nombre completo o razón social" required>
+                    </div>
+
+                    <div class="campo-venta campo-venta-completo">
+                        <label for="cliente-telefono">Teléfono <small>(opcional)</small></label>
+                        <input type="tel" id="cliente-telefono"
+                               maxlength="20" placeholder="Número de teléfono">
+                    </div>
+
+                </div>
+
+                <div class="acciones-modal-venta">
+                    <button type="button" class="btn-cancelar-venta"
+                            id="cancelar-modal-cliente">Cancelar</button>
+
+                    <button type="submit" class="btn-guardar-venta">
+                        <i class="fa-solid fa-check"></i> Guardar cliente
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL DE COMPROBANTE -->
+    <div class="modal-venta" id="modal-comprobante" hidden>
+        <div class="contenido-modal-venta modal-vista-comprobante">
+
+            <div class="encabezado-modal-venta no-imprimir">
+                <div>
+                    <h2>Comprobante de venta</h2>
+                    <p>Revisa el documento antes de imprimirlo.</p>
+                </div>
+
+                <button type="button" class="cerrar-modal-venta"
+                        id="cerrar-modal-comprobante" aria-label="Cerrar">×</button>
+            </div>
+
+            <div id="contenido-comprobante" class="documento-comprobante"></div>
+
+            <div class="acciones-modal-venta no-imprimir">
+                <button type="button" class="btn-cancelar-venta"
+                        id="cerrar-vista-comprobante">Cerrar</button>
+
+                <button type="button" class="btn-imprimir-comprobante"
+                        id="btn-imprimir-comprobante">
+                    <i class="fa-solid fa-print"></i> Imprimir comprobante
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

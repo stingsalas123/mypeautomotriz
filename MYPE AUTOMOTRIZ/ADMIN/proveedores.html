@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proveedores | Inventario de Repuestos</title>
+
+    <link rel="stylesheet" href="../CSS/inicio.css">
+    <link rel="stylesheet" href="../CSS/menu.css">
+    <link rel="stylesheet" href="../CSS/proveedores.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="../JS/menu.js" defer></script>
+    <script src="../JS/proveedores.js" defer></script>
+</head>
+
+<body>
+
+    <!-- MENÚ LATERAL -->
+    <aside class="menu-lateral" id="menu-lateral">
+
+        <div class="menu-marca">
+            <br>
+            <img src="../IMG/Logo AVERAGE MYPE AHHH.png" alt="Logo AutoPartes">
+        </div>
+
+        <nav class="menu-navegacion">
+
+            <span class="menu-seccion">PRINCIPAL</span>
+
+            <a href="inicio.html" class="menu-enlace">
+                <i class="fa-solid fa-house"></i>
+                <span class="menu-texto">Inicio</span>
+            </a>
+
+            <span class="menu-seccion">ALMACÉN</span>
+
+            <div class="menu-grupo">
+                <a href="almacenes.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-warehouse"></i>
+                    <span class="menu-texto">Almacenes</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="ubicaciones.html" class="submenu-enlace">
+                        <i class="fa-regular fa-map"></i>
+                        <span>Ubicaciones</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="menu-grupo">
+                <a href="productos.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                    <span class="menu-texto">Productos</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="marcas.html" class="submenu-enlace">
+                        <i class="fa-solid fa-tags"></i>
+                        <span>Marcas</span>
+                    </a>
+
+                    <a href="categorias.html" class="submenu-enlace">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Categorías</span>
+                    </a>
+
+                    <a href="unidades.html" class="submenu-enlace">
+                        <i class="fa-solid fa-ruler-combined"></i>
+                        <span>Unidades de medida</span>
+                    </a>
+
+                    <a href="compatibilidad.html" class="submenu-enlace">
+                        <i class="fa-solid fa-industry"></i>
+                        <span>Vehículos compatibles</span>
+                    </a>
+                </div>
+            </div>
+
+            <span class="menu-seccion">OPERACIONES</span>
+
+            <div class="menu-grupo">
+                <a href="compras.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-cart-plus"></i>
+                    <span class="menu-texto">Compras</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="condicionpago.html" class="submenu-enlace">
+                        <i class="fa-solid fa-cash-register"></i>
+                        <span>Condición de pago</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="menu-grupo">
+                <a href="ventas.html" class="menu-enlace menu-enlace-submenu activo">
+                    <i class="fa-solid fa-tags"></i>
+                    <span class="menu-texto">Ventas</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="metodospago.html" class="submenu-enlace">
+                        <i class="fa-solid fa-wallet"></i>
+                        <span>Métodos de pago</span>
+                    </a>
+
+                    <a href="tipocomprobante.html" class="submenu-enlace">
+                        <i class="fa-solid fa-ticket"></i>
+                        <span>Tipos de comprobante</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="menu-grupo">
+                <a href="clientes.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-address-book"></i>
+                    <span class="menu-texto">Clientes</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="tipocliente.html" class="submenu-enlace">
+                        <i class="fa-regular fa-font-awesome"></i>
+                        <span>Tipos de cliente</span>
+                    </a>
+                </div>
+            </div>
+
+            <a href="proveedores.html" class="menu-enlace">
+                <i class="fa-solid fa-hand-holding-hand"></i>
+                <span class="menu-texto">Proveedores</span>
+            </a>
+
+            <span class="menu-seccion">CONTROL</span>
+
+            <a href="vehiculos.html" class="menu-enlace">
+                <i class="fa-solid fa-car"></i>
+                <span class="menu-texto">Vehículos</span>
+            </a>
+
+            <a href="movimientos.html" class="menu-enlace">
+                <i class="fa-solid fa-arrow-down-up-across-line"></i>
+                <span class="menu-texto">Kardex</span>
+            </a>
+
+            <a href="reportes.html" class="menu-enlace">
+                <i class="fa-solid fa-chart-column"></i>
+                <span class="menu-texto">Reportes</span>
+            </a>
+
+            <div class="menu-grupo">
+                <a href="empleados.html" class="menu-enlace menu-enlace-submenu">
+                    <i class="fa-solid fa-users"></i>
+                    <span class="menu-texto">Empleados</span>
+                    <span class="menu-flecha">›</span>
+                </a>
+
+                <div class="menu-subopciones">
+                    <a href="roles.html" class="submenu-enlace">
+                        <i class="fa-solid fa-user-shield"></i>
+                        <span>Roles</span>
+                    </a>
+                </div>
+            </div>
+
+        </nav>
+    </aside>
+
+    <!-- ZONA PRINCIPAL -->
+    <div class="zona-principal">
+
+        <header class="barra-superior">
+            <button type="button" class="btn-menu" id="btn-menu"
+                    aria-label="Contraer menú" aria-expanded="true">☰</button>
+
+            <div class="barra-titulo">
+                <h1>Ventas</h1>
+            </div>
+
+            <div class="barra-derecha">
+                <div class="usuario-info">
+                    <div class="usuario-datos">
+                        <strong>Shelviert Salas</strong>
+                        <span>Administrador</span>
+                    </div>
+                </div>
+                <a href="../index.html" class="btn-cerrar-sesion">Salir</a>
+            </div>
+        </header>
+
+            <!-- CONTENIDO PRINCIPAL -->
+        <main class="contenido-pagina catalogo-pagina proveedores-pagina">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado-proveedores">
+            <div>
+                <h1>Gestión de proveedores</h1>
+                <p>Administra la información de los proveedores de repuestos y suministros.</p>
+            </div>
+
+            <button type="button" class="btn-nuevo-proveedor" id="btn-nuevo-proveedor">
+                <i class="fa-solid fa-plus"></i>
+                Nuevo proveedor
+            </button>
+        </section>
+
+        <!-- RESUMEN -->
+        <section class="resumen-proveedores">
+
+            <article class="tarjeta-resumen">
+                <p>Total de proveedores</p>
+                <h2 id="total-proveedores">0</h2>
+                <i class="fa-solid fa-truck-field"></i>
+            </article>
+
+            <article class="tarjeta-resumen">
+                <p>Proveedores activos</p>
+                <h2 id="proveedores-activos">0</h2>
+                <i class="fa-solid fa-circle-check"></i>
+            </article>
+
+            <article class="tarjeta-resumen">
+                <p>Proveedores inactivos</p>
+                <h2 id="proveedores-inactivos">0</h2>
+                <i class="fa-solid fa-circle-xmark"></i>
+            </article>
+
+        </section>
+
+        <!-- FILTROS -->
+        <section class="panel-filtros-proveedores">
+
+            <div class="filtros-titulo">
+                <h3><i class="fa-solid fa-filter"></i> Filtrar proveedores</h3>
+
+                <button type="button" class="btn-limpiar" id="btn-limpiar">
+                    Limpiar filtros
+                </button>
+            </div>
+
+            <div class="filtros-proveedores">
+
+                <div class="campo-filtro">
+                    <label for="buscar-proveedor">Buscar</label>
+
+                    <div class="input-busqueda">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="search" id="buscar-proveedor"
+                            placeholder="Nombre, documento, contacto o teléfono...">
+                    </div>
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="filtro-tipo-documento">Tipo de documento</label>
+                    <select id="filtro-tipo-documento">
+                        <option value="">Todos</option>
+                        <option value="RUC">RUC</option>
+                        <option value="DNI">DNI</option>
+                        <option value="CE">Carné de extranjería</option>
+                        <option value="Pasaporte">Pasaporte</option>
+                        <option value="Otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="filtro-estado">Estado</label>
+                    <select id="filtro-estado">
+                        <option value="">Todos</option>
+                        <option value="Activo">Activo</option>
+                        <option value="Inactivo">Inactivo</option>
+                    </select>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TABLA -->
+        <section class="panel-proveedores">
+
+            <div class="tabla-encabezado">
+                <div>
+                    <h2>Listado de proveedores</h2>
+                    <p id="texto-resultados">Cargando proveedores...</p>
+                </div>
+            </div>
+
+            <div class="panel-tabla-proveedores">
+                <table class="tabla-proveedores">
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Documento</th>
+                            <th>Nombre / Razón social</th>
+                            <th>Contacto</th>
+                            <th>Teléfono</th>
+                            <th>Correo</th>
+                            <th>Fecha de registro</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabla-proveedores"></tbody>
+
+                </table>
+            </div>
+
+            <div class="pie-tabla">
+                <i class="fa-solid fa-circle-info"></i>
+                Los registros de esta versión son demostrativos y se pierden al recargar la página.
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- MODAL PROVEEDOR -->
+    <div class="modal-proveedor" id="modal-proveedor" hidden>
+
+        <div class="contenido-modal-proveedor">
+
+            <div class="modal-encabezado">
+                <div>
+                    <h2 id="titulo-modal">Nuevo proveedor</h2>
+                    <p>Completa los datos del proveedor.</p>
+                </div>
+
+                <button type="button" class="btn-cerrar-modal" id="cerrar-modal">
+                    ×
+                </button>
+            </div>
+
+            <form id="form-proveedor">
+
+                <input type="hidden" id="id-proveedor">
+
+                <div class="formulario-proveedor" >
+
+                    <div class="campo-formulario">
+                        <label for="tipo-documento">Tipo de documento</label>
+                        <select id="tipo-documento">
+                            <option value="">Seleccionar</option>
+                            <option value="RUC">RUC</option>
+                            <option value="DNI">DNI</option>
+                            <option value="CE">Carné de extranjería</option>
+                            <option value="Pasaporte">Pasaporte</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="nro-documento">Número de documento</label>
+                        <input type="text" id="nro-documento"
+                            maxlength="20"
+                            placeholder="Ej. 20123456789">
+                    </div>
+
+                    <div class="campo-formulario campo-completo">
+                        <label for="nombre-razon-social">Nombre / Razón social</label>
+                        <input type="text" id="nombre-razon-social"
+                            maxlength="150"
+                            placeholder="Ej. Importaciones Automotrices S.A.C."
+                            required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="contacto-proveedor">Persona de contacto</label>
+                        <input type="text" id="contacto-proveedor"
+                            maxlength="100"
+                            placeholder="Nombre del contacto">
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="telefono-proveedor">Teléfono</label>
+                        <input type="tel" id="telefono-proveedor"
+                            maxlength="20"
+                            placeholder="Ej. 987654321">
+                    </div>
+
+                    <div class="campo-formulario campo-completo">
+                        <label for="correo-proveedor">Correo electrónico</label>
+                        <input type="email" id="correo-proveedor"
+                            maxlength="120"
+                            placeholder="proveedor@correo.com">
+                    </div>
+
+                    <div class="campo-formulario campo-completo">
+                        <label for="direccion-proveedor">Dirección</label>
+                        <textarea id="direccion-proveedor"
+                                maxlength="200"
+                                rows="3"
+                                placeholder="Dirección del proveedor"></textarea>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="estado-proveedor">Estado</label>
+                        <select id="estado-proveedor" required>
+                            <option value="Activo">Activo</option>
+                            <option value="Inactivo">Inactivo</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="acciones-modal">
+
+                    <button type="button" class="btn-cancelar" id="cancelar-modal">
+                        Cancelar
+                    </button>
+
+                    <button type="submit" class="btn-guardar">
+                        <i class="fa-solid fa-check"></i>
+                        Guardar proveedor
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
